@@ -1,0 +1,31 @@
+#accordion{
+    width:500px;
+}
+details{
+    border:1px solid #e5d7eb;
+    border-radius:8px;
+    padding:15px;
+    margin-bottom:8px;
+}
+summary{
+    cursor:pointer;
+    font-weight:600;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+summary::after{
+    content:"▼";
+    transition:rotate 0.3s ease;
+}
+details[open] summary::after{
+    rotate:180deg;
+}
+details[open]::details-content{
+    background:lightblue;
+    color:#000;
+    color:blue;
+    border:1px solid grey;
+    padding:10px;
+    margin-top:20px;
+}
